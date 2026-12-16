@@ -73,8 +73,8 @@ The check runs against a compound index on `(tableNumber, startTime, endTime)`.
 ### Installation
 
 ```bash
-git clone https://github.com/Azhagulakshmiohm/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Azhagulakshmiohm/Restaurant-Management-System.git
+cd Restaurant-Management-System
 ```
 
 **Backend**
